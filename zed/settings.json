@@ -1,0 +1,58 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "theme": {
+    "mode": "dark",
+    "light": "Gruvbox Light",
+    "dark": "Gruvbox Dark"
+  },
+  "buffer_font_family": "Intel One Mono",
+  "buffer_font_size": 13,
+  "buffer_line_height": { "custom": 1.4 },
+  "buffer_font_weight": 300,
+  "ui_font_family": "SN Pro",
+  "ui_font_size": 16,
+  "icon_theme": "Warm Charmed Icons",
+  "toolbar": { "breadcrumbs": false, "quick_actions": false },
+  "title_bar": {
+    "show_sign_in": false,
+    "show_user_menu": false,
+    "show_onboarding_banner": false
+  },
+  "project_panel": { "entry_spacing": "standard", "dock": "left" },
+  "tabs": { "file_icons": true },
+  "tab_size": 2,
+  "hard_tabs": false,
+  "format_on_save": "on",
+  "remove_trailing_whitespace_on_save": true,
+  "ensure_final_newline_on_save": true,
+  "show_whitespaces": "trailing",
+  "languages": {
+    "JSONC": {
+      "prettier": { "trailingComma": "none" }
+    }
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry",
+      "default_mode": "default"
+    }
+  },
+  "agent": {
+    "dock": "right",
+    "single_file_review": true
+  },
+  "edit_predictions": {
+    "provider": "none"
+  }
+}
