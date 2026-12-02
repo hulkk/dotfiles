@@ -12,14 +12,34 @@
     "light": "Gruvbox Light",
     "dark": "Gruvbox Dark",
   },
-  "buffer_font_family": "Hack",
+  "buffer_font_family": "Intel One Mono",
   "buffer_font_size": 12,
+  "buffer_line_height": { "custom": 1.4 },
+  "buffer_font_weight": 300,
   "ui_font_family":"SN Pro",
   "ui_font_size": 16,
+  "icon_theme": "Warm Charmed Icons",
+  "toolbar": { "breadcrumbs": false, "quick_actions": false },
+  "title_bar": { "show_sign_in": false, "show_user_menu": false, "show_onboarding_banner": false },
+  "project_panel": { "entry_spacing":"standard", "dock": "left" },
+  "tabs": { "file_icons": true },
+  "tab_size": 2,
+  "hard_tabs": false,
   "telemetry": {
     "diagnostics": false,
-    "metrics": false,
-    "anthropic_retention": false
+    "metrics": false
   },
-  "icon_theme": "Base Charmed Icons",
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry",
+      "default_mode": "default"
+    }
+  },
+  "agent": {
+    "dock": "right",
+    "single_file_review": true
+  },
+  "edit_predictions": {
+    "provider": "none"
+  },
 }
